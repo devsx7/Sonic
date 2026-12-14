@@ -59,8 +59,10 @@ markdownRenderer = "0.46.0"
 junit4 = "4.13.2"
 jmdns = "3.6.5"
 ktlintGradle = "14.2.0"
+supabase = "3.9.0"
 
 [libraries]
+supabase-auth = { module = "io.github.jan-tennert.supabase:auth-kt", version.ref = "supabase" }
 kotlin-annotations-jvm = { module = "org.jetbrains.kotlin:kotlin-annotations-jvm", version.ref = "kotlin" }
 robolectric = { module = "org.robolectric:robolectric", version = "4.18.1" }
 kotlinx-coroutines-test = { module = "org.jetbrains.kotlinx:kotlinx-coroutines-test", version.ref = "kotlinxCoroutines" }
